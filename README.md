@@ -46,23 +46,6 @@ Instead of limiting creativity to predefined filters, CAMOD explores a more intu
 
 ## How CAMOD Works
 
-```mermaid
-flowchart LR
-    A["01. CAPTURE<br/>Take an original photograph."]
-    --> B["02. IMAGINE<br/>Describe desired changes<br/>using a text prompt."]
-    --> C["03. TRANSFORM<br/>AI processes the image<br/>based on your prompt."]
-    --> D["04. PREVIEW<br/>Review the generated result."]
-    --> E["05. SAVE<br/>Keep the transformed image<br/>alongside the original."]
-
-    style A fill:#252525,stroke:#7E3ACE,color:#fff
-    style B fill:#252525,stroke:#7E3ACE,color:#fff
-    style C fill:#252525,stroke:#7E3ACE,color:#fff
-    style D fill:#252525,stroke:#7E3ACE,color:#fff
-    style E fill:#252525,stroke:#7E3ACE,color:#fff
-```
-
-### Workflow Overview
-
 | Stage | Description |
 |---|---|
 | **Capture** | Users take a photograph through CAMOD's camera interface. |
