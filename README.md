@@ -2,7 +2,7 @@
 <img src="./camod logo.png" alt="CAMOD LOGO" width="300"/>
 </p>
 
-![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
+![Typing Animation](https://waveify.onrender.com/api/typing/terminal?text=Shape+your+reality&speed=50&color=%23000000&backgroundColor=%23ffffff&fontSize=20&fontFamily=monospace&width=400&height=60&cursor=true&cursorColor=%23000000&type=terminal&prompt=&soundEnabled=true&easing=easeIn)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android" />
@@ -100,5 +100,6 @@ CAMOD is being developed as an exploration of AI-powered mobile photography and 
 <div align="center" ><img alt="" width="100%" src="https://github.com/Carol42/Carol42/blob/main/assets/footer.png"></div>
 
 **CAMOD — Capture Beyond the Ordinary.**
+![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
 
 </div>
