@@ -56,19 +56,6 @@ This approach aims to make the application scalable and easier to extend with ad
 - Improved real-time image transformations.
 - Deeper integration with smartphone camera hardware.
 
-## Hackathon Project
-**iQOO Builders Cup 2026**
-CAMOD is being developed as an exploration of AI-powered mobile photography and intelligent smartphone experiences.
-
-- [x] Project concept and initial design
-- [x] Android project setup
-- [ ] Camera integration
-- [ ] Real-time visual processing
-- [ ] AI Looks implementation
-- [ ] Prompt-based customization
-- [ ] Performance optimization
-- [ ] Final prototype
-
 ---
 <div align="center">
 
@@ -84,10 +71,9 @@ CAMOD is being developed as an exploration of AI-powered mobile photography and 
     </a>
 </div>
 
-<p align="right"><a href="#top"><img src="https://img.shields.io/static/v1?label&message=back+to+top&color=7E3ACE&style=flat&logo" alt="back to top" /></a></p>
-<div align="center" ><img alt="" width="100%" src="https://github.com/Carol42/Carol42/blob/main/assets/footer.png"></div>
-
 **CAMOD — Capture Beyond the Ordinary.**
 ![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
 
+<p align="right"><a href="#top"><img src="https://img.shields.io/static/v1?label&message=back+to+top&color=7E3ACE&style=flat&logo" alt="back to top" /></a></p>
+<div align="center" ><img alt="" width="100%" src="https://github.com/Carol42/Carol42/blob/main/assets/footer.png"></div>
 </div>
