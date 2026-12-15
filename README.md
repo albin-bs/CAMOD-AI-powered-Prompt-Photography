@@ -2,8 +2,6 @@
 <img src="./camod logo.png" alt="CAMOD LOGO" width="300"/>
 </p>
 
-![Typing Animation](https://waveify.onrender.com/api/typing/terminal?text=Shape+your+reality&speed=50&color=%23000000&backgroundColor=%23ffffff&fontSize=20&fontFamily=monospace&width=400&height=60&cursor=true&cursorColor=%23000000&type=terminal&prompt=&soundEnabled=true&easing=easeIn)
-
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android" />
   <img src="https://img.shields.io/badge/Language-Kotlin-purple?style=for-the-badge&logo=kotlin" />
@@ -33,23 +31,13 @@ Users can access conventional camera controls while exploring intelligent visual
 - **Creative Presets:** Save and reuse personalized visual configurations.
 - **Minimalist Interface:** A clean, intuitive camera experience.
 
-## Technology Stack
+## Technologies and Tools
 
-| Technology | Purpose |
-|---|---|
-| Kotlin | Primary programming language |
-| Jetpack Compose | Modern Android UI |
-| CameraX | Camera integration |
-| OpenGL ES 2.0 | GPU-accelerated graphics processing |
-| AI Models | Intelligent visual processing and creative effects |
-
-<h2 align="center">🛠️ Technologies & Tools</h2>
-
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,git,github&theme=dark" />
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
   <img src="https://img.shields.io/badge/CameraX-34A853?style=for-the-badge&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenGL%20ES-5586A4?style=for-the-badge&logo=opengl&logoColor=white" />
