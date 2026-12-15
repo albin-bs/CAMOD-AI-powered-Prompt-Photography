@@ -51,58 +51,35 @@ Instead of limiting creativity to predefined filters, CAMOD explores a more intu
 
 ## How CAMOD Works
 
-<div align="center">
+CAMOD follows a five-stage workflow that combines traditional photography with AI-powered image transformation.
 
-<table>
-<tr>
-<td align="center" width="18%">
-  <h3>01</h3>
-  📷
-  <br/>
-  <b>CAPTURE</b>
-  <br/>
-  <sub>Take a photograph</sub>
-</td>
-<td align="center">➜</td>
-<td align="center" width="18%">
-  <h3>02</h3>
-  ✨
-  <br/>
-  <b>IMAGINE</b>
-  <br/>
-  <sub>Describe your vision</sub>
-</td>
-<td align="center">➜</td>
-<td align="center" width="18%">
-  <h3>03</h3>
-  🤖
-  <br/>
-  <b>TRANSFORM</b>
-  <br/>
-  <sub>AI processes the image</sub>
-</td>
-<td align="center">➜</td>
-<td align="center" width="18%">
-  <h3>04</h3>
-  🖼️
-  <br/>
-  <b>PREVIEW</b>
-  <br/>
-  <sub>Review the result</sub>
-</td>
-<td align="center">➜</td>
-<td align="center" width="18%">
-  <h3>05</h3>
-  💾
-  <br/>
-  <b>SAVE</b>
-  <br/>
-  <sub>Keep your creation</sub>
-</td>
-</tr>
-</table>
+```mermaid
+flowchart TD
+    A["01. CAPTURE<br/><br/>Capture an original photograph<br/>using the CAMOD camera interface."] 
+    --> B["02. IMAGINE<br/><br/>Enter a natural-language prompt<br/>describing the desired changes,<br/>style or visual outcome."]
 
-</div>
+    B --> C["03. AI TRANSFORMATION<br/><br/>Submit the original photograph<br/>and text prompt to an AI image<br/>generation service for processing."]
+
+    C --> D["04. PREVIEW & REVIEW<br/><br/>Display the generated photograph<br/>and allow users to inspect the<br/>transformed result."]
+
+    D --> E["05. SAVE & MANAGE<br/><br/>Save the final result separately<br/>while preserving the original<br/>photograph for future reference."]
+
+    style A fill:#252525,stroke:#7E3ACE,color:#ffffff
+    style B fill:#252525,stroke:#7E3ACE,color:#ffffff
+    style C fill:#252525,stroke:#7E3ACE,color:#ffffff
+    style D fill:#252525,stroke:#7E3ACE,color:#ffffff
+    style E fill:#252525,stroke:#7E3ACE,color:#ffffff
+```
+
+### Workflow Overview
+
+| Stage | Description |
+|---|---|
+| **Capture** | Users take a photograph through CAMOD's camera interface. |
+| **Imagine** | Users describe the intended transformation using natural-language prompts. |
+| **AI Transformation** | The original image and prompt are sent to an integrated AI image-generation service. |
+| **Preview & Review** | Users examine the generated image and decide whether it meets their expectations. |
+| **Save & Manage** | The transformed image is saved separately, preserving the original photograph. |
 
 ## Technology Stack
 
