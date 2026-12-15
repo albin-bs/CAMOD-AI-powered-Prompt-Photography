@@ -1,5 +1,5 @@
 <img src="public/camod.png" alt="CAMOD" width="800"/>
-# CAMOD
+## CAMOD
 An AI-Powered Camera
 
 **Redefining mobile photography through artificial intelligence.**
@@ -45,16 +45,12 @@ This approach aims to make the application scalable and easier to extend with ad
 - Improved real-time image transformations.
 - Deeper integration with smartphone camera hardware.
 
-## Platform
-- Android
-- Smartphone-first experience
-
 ## Hackathon Project
 **iQOO Builders Cup 2026**
 CAMOD is being developed as an exploration of AI-powered mobile photography and intelligent smartphone experiences.
 
 ## Project Status
-🚧 Under Development
+Under Development
 This repository currently contains the project's documentation. Source code and implementation details will be added as development progresses.
 
 ---
@@ -65,6 +61,15 @@ This repository currently contains the project's documentation. Source code and 
 <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="100">
 
 ---
+
+<div align="center">
+    <a href="https://git.io/typing-svg">
+        <img alt="thanks for your visit" src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&size=24&pause=1000&color=7E3ACECE&center=true&vCenter=true&width=435&lines=Thanks+for+your+visit!" >
+    </a>
+</div>
+
+<p align="right"><a href="#top"><img src="https://img.shields.io/static/v1?label&message=back+to+top&color=7E3ACE&style=flat&logo" alt="back to top" /></a></p>
+<div align="center" ><img alt="" width="100%" src="https://github.com/Carol42/Carol42/blob/main/assets/footer.png"></div>
 
 **CAMOD — Capture Beyond the Ordinary.**
 
