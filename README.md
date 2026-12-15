@@ -33,17 +33,21 @@ Users can access conventional camera controls while exploring intelligent visual
 
 ## Technologies and Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,git,github&theme=dark" />
-</p>
+## Technologies and Tools
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-  <img src="https://img.shields.io/badge/CameraX-34A853?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenGL%20ES-5586A4?style=for-the-badge&logo=opengl&logoColor=white" />
-  <img src="https://img.shields.io/badge/GLSL-GPU%20Shaders-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Android%20SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-</p>
+| Technology | Logo / Badge | Purpose |
+|---|---|---|
+| Kotlin | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) | Primary programming language |
+| Android Studio | ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white) | Android development environment |
+| Gradle | ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white) | Build automation |
+| Git | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) | Version control |
+| GitHub | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) | Source code hosting |
+| Jetpack Compose | ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) | User interface |
+| CameraX | ![CameraX](https://img.shields.io/badge/CameraX-3DDC84?style=for-the-badge&logo=android&logoColor=white) | Camera integration |
+| OpenGL ES | ![OpenGL ES](https://img.shields.io/badge/OpenGL_ES-5586A4?style=for-the-badge&logo=opengl&logoColor=white) | Graphics rendering |
+| GLSL | ![GLSL](https://img.shields.io/badge/GLSL-5686A5?style=for-the-badge&logo=opengl&logoColor=white) | Graphics shader programming |
+| GPU Shaders | ![GPU Shaders](https://img.shields.io/badge/GPU_Shaders-9146FF?style=for-the-badge&logo=opengl&logoColor=white) | GPU-accelerated visual effects |
+| Android SDK | ![Android SDK](https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white) | Android platform development |
 
 ## Development Approach
 CAMOD is being developed with a modular architecture, separating camera functionality, user interface, graphics processing, and AI-related components.
@@ -69,11 +73,11 @@ This approach aims to make the application scalable and easier to extend with ad
     <a href="https://git.io/typing-svg">
         <img alt="thanks for your visit" src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&size=24&pause=1000&color=7E3ACECE&center=true&vCenter=true&width=435&lines=Thanks+for+your+visit!" >
     </a>
+  <p align="right"></p>
+<div align="center" ><img alt="" width="100%" src="https://github.com/Carol42/Carol42/blob/main/assets/footer.png"></div>
 </div>
-
+<a href="#top"><img src="https://img.shields.io/static/v1?label&message=back+to+top&color=7E3ACE&style=flat&logo" alt="back to top" /></a
 **CAMOD — Capture Beyond the Ordinary.**
 ![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
 
-<p align="right"><a href="#top"><img src="https://img.shields.io/static/v1?label&message=back+to+top&color=7E3ACE&style=flat&logo" alt="back to top" /></a></p>
-<div align="center" ><img alt="" width="100%" src="https://github.com/Carol42/Carol42/blob/main/assets/footer.png"></div>
 </div>
