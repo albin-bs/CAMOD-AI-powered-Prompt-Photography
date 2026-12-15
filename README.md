@@ -101,19 +101,34 @@ Future development may explore:
 ## People Behind CAMOD
 
 <div align="center">
-  <a href="https://github.com/albin-bs">
-    <img src="https://github.com/albin-bs.png" width="110" alt="Albin" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Actinker">
-    <img src="https://github.com/Actinker.png" width="110" alt="Actinker" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/nabzzaki">
-    <img src="https://github.com/nabzzaki.png" width="110" alt="nabzzaki" />
-  </a>
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/albin-bs">
+          <img src="https://github.com/albin-bs.png" width="110" alt="Albin"/>
+        </a>
+        <br/>
+        <b>albin-bs</b>
+      </td>
+      <td width="40"></td>
+      <td align="center">
+        <a href="https://github.com/Actinker">
+          <img src="https://github.com/Actinker.png" width="110" alt="Actinker"/>
+        </a>
+        <br/>
+        <b>Actinker</b>
+      </td>
+      <td width="40"></td>
+      <td align="center">
+        <a href="https://github.com/nabzzaki">
+          <img src="https://github.com/nabzzaki.png" width="110" alt="nabzzaki"/>
+        </a>
+        <br/>
+        <b>nabzzaki</b>
+      </td>
+    </tr>
+  </table>
 </div>
-
 
 ---
 
