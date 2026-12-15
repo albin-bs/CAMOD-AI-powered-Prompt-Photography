@@ -49,20 +49,18 @@ Instead of limiting creativity to predefined filters, CAMOD explores a more intu
 ## How CAMOD Works
 
 ```mermaid
-flowchart TB
-    A["01. CAPTURE<br/>Take an original photograph<br/>using the CAMOD camera."]
-    --> B["02. IMAGINE<br/>Describe the desired changes<br/>using a text prompt."]
-    --> C["03. TRANSFORM<br/>AI processes the photograph<br/>based on your prompt."]
-
-    C --> D["04. PREVIEW<br/>Review and inspect<br/>the generated result."]
-    --> E["05. SAVE<br/>Save the transformed image<br/>while keeping the original."]
+flowchart LR
+    A["01. CAPTURE<br/>Take an original photograph."]
+    --> B["02. IMAGINE<br/>Describe desired changes<br/>using a text prompt."]
+    --> C["03. TRANSFORM<br/>AI processes the image<br/>based on your prompt."]
+    --> D["04. PREVIEW<br/>Review the generated result."]
+    --> E["05. SAVE<br/>Keep the transformed image<br/>alongside the original."]
 
     style A fill:#252525,stroke:#7E3ACE,color:#fff
     style B fill:#252525,stroke:#7E3ACE,color:#fff
     style C fill:#252525,stroke:#7E3ACE,color:#fff
     style D fill:#252525,stroke:#7E3ACE,color:#fff
     style E fill:#252525,stroke:#7E3ACE,color:#fff
-
 ```
 
 ### Workflow Overview
