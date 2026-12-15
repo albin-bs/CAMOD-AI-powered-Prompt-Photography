@@ -32,8 +32,6 @@ Instead of limiting creativity to predefined filters, CAMOD explores a more intu
 
 <div align="center">
 
-  <h3>Imagine it. Describe it. Capture it.</h3>
-
 </div>
 
 ## Key Features
