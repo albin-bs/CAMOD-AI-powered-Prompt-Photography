@@ -1,6 +1,4 @@
 <img src="public/camod.png" alt="CAMOD" width="800"/>
-# CAMOD
-## An AI-Powered Camera
 
 **Redefining mobile photography through artificial intelligence.**
 CAMOD is an AI-powered Android camera application designed to bring intelligent visual processing and creative flexibility into a unified photography experience. It combines conventional camera functionality with AI-assisted visual effects, customizable creative styles, and GPU-accelerated processing.
