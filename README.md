@@ -48,27 +48,21 @@ Instead of limiting creativity to predefined filters, CAMOD explores a more intu
 
 ## How CAMOD Works
 
-
-## How CAMOD Works
-
-CAMOD follows a five-stage workflow that combines traditional photography with AI-powered image transformation.
-
 ```mermaid
-flowchart TD
-    A["01. CAPTURE<br/><br/>Capture an original photograph<br/>using the CAMOD camera interface."] 
-    --> B["02. IMAGINE<br/><br/>Enter a natural-language prompt<br/>describing the desired changes,<br/>style or visual outcome."]
+flowchart TB
+    A["01. CAPTURE<br/>Take an original photograph<br/>using the CAMOD camera."]
+    --> B["02. IMAGINE<br/>Describe the desired changes<br/>using a text prompt."]
+    --> C["03. TRANSFORM<br/>AI processes the photograph<br/>based on your prompt."]
 
-    B --> C["03. AI TRANSFORMATION<br/><br/>Submit the original photograph<br/>and text prompt to an AI image<br/>generation service for processing."]
+    C --> D["04. PREVIEW<br/>Review and inspect<br/>the generated result."]
+    --> E["05. SAVE<br/>Save the transformed image<br/>while keeping the original."]
 
-    C --> D["04. PREVIEW & REVIEW<br/><br/>Display the generated photograph<br/>and allow users to inspect the<br/>transformed result."]
+    style A fill:#252525,stroke:#7E3ACE,color:#fff
+    style B fill:#252525,stroke:#7E3ACE,color:#fff
+    style C fill:#252525,stroke:#7E3ACE,color:#fff
+    style D fill:#252525,stroke:#7E3ACE,color:#fff
+    style E fill:#252525,stroke:#7E3ACE,color:#fff
 
-    D --> E["05. SAVE & MANAGE<br/><br/>Save the final result separately<br/>while preserving the original<br/>photograph for future reference."]
-
-    style A fill:#252525,stroke:#7E3ACE,color:#ffffff
-    style B fill:#252525,stroke:#7E3ACE,color:#ffffff
-    style C fill:#252525,stroke:#7E3ACE,color:#ffffff
-    style D fill:#252525,stroke:#7E3ACE,color:#ffffff
-    style E fill:#252525,stroke:#7E3ACE,color:#ffffff
 ```
 
 ### Workflow Overview
