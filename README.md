@@ -22,8 +22,6 @@
 
 ---
 
-## About CAMOD
-
 CAMOD is an AI-powered Android camera application designed to bring photography and generative AI together.
 
 Traditional cameras allow users to capture what they see, while editing applications let them modify it afterwards. CAMOD aims to bring these experiences closer together.
@@ -50,21 +48,61 @@ Instead of limiting creativity to predefined filters, CAMOD explores a more intu
 
 ## How CAMOD Works
 
+
+## How CAMOD Works
+
 <div align="center">
 
-  <img src="https://img.shields.io/badge/01-CAPTURE-7E3ACE?style=for-the-badge" alt="Capture"/>
-  <img src="https://img.shields.io/badge/02-IMAGINE-7E3ACE?style=for-the-badge" alt="Imagine"/>
-  <img src="https://img.shields.io/badge/03-TRANSFORM-7E3ACE?style=for-the-badge" alt="Transform"/>
-  <img src="https://img.shields.io/badge/04-PREVIEW-7E3ACE?style=for-the-badge" alt="Preview"/>
-  <img src="https://img.shields.io/badge/05-SAVE-7E3ACE?style=for-the-badge" alt="Save"/>
+<table>
+<tr>
+<td align="center" width="18%">
+  <h3>01</h3>
+  📷
+  <br/>
+  <b>CAPTURE</b>
+  <br/>
+  <sub>Take a photograph</sub>
+</td>
+<td align="center">➜</td>
+<td align="center" width="18%">
+  <h3>02</h3>
+  ✨
+  <br/>
+  <b>IMAGINE</b>
+  <br/>
+  <sub>Describe your vision</sub>
+</td>
+<td align="center">➜</td>
+<td align="center" width="18%">
+  <h3>03</h3>
+  🤖
+  <br/>
+  <b>TRANSFORM</b>
+  <br/>
+  <sub>AI processes the image</sub>
+</td>
+<td align="center">➜</td>
+<td align="center" width="18%">
+  <h3>04</h3>
+  🖼️
+  <br/>
+  <b>PREVIEW</b>
+  <br/>
+  <sub>Review the result</sub>
+</td>
+<td align="center">➜</td>
+<td align="center" width="18%">
+  <h3>05</h3>
+  💾
+  <br/>
+  <b>SAVE</b>
+  <br/>
+  <sub>Keep your creation</sub>
+</td>
+</tr>
+</table>
 
 </div>
-
-1. **Capture** – Take a photograph using the CAMOD camera.
-2. **Imagine** – Describe the changes you want using a text prompt.
-3. **Transform** – CAMOD processes the photograph using an AI image-generation service.
-4. **Preview** – Review the generated result.
-5. **Save** – Keep the transformed photograph alongside the original.
 
 ## Technology Stack
 
@@ -91,21 +129,9 @@ Future development may explore:
 - **Custom Creative Styles** – Allowing users to experiment with their own visual references and reusable styles.
 - **Adaptive AI Processing** – Optimising features according to device capabilities and available resources.
 
-## Project Status
-
-CAMOD is currently in its early development stage.
-
-The initial focus is on establishing a functional Android camera experience and integrating AI-powered image transformation.
-
-The application will evolve through incremental development, with new capabilities introduced as they become technically feasible.
-
 ---
 
 <div align="center">
-
-  <h2>CAMOD</h2>
-
-  <h3>Shape Your Reality.</h3>
 
   <img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&size=22&pause=1000&color=7E3ACE&center=true&vCenter=true&width=435&lines=Thanks+for+visiting!;Keep+creating.;Keep+imagining." alt="Thanks for visiting"/>
 
