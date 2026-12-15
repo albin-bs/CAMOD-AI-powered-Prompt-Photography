@@ -1,4 +1,13 @@
+<p align="center">
 <img src="./camod logo.png" alt="CAMOD LOGO" width="300"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android" />
+  <img src="https://img.shields.io/badge/Language-Kotlin-purple?style=for-the-badge&logo=kotlin" />
+  <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Under%20Development-orange?style=for-the-badge" />
+</p>
 
 **Redefining mobile photography through artificial intelligence.**
 CAMOD is an AI-powered Android camera application designed to bring intelligent visual processing and creative flexibility into a unified photography experience. It combines conventional camera functionality with AI-assisted visual effects, customizable creative styles, and GPU-accelerated processing.
@@ -46,6 +55,15 @@ This approach aims to make the application scalable and easier to extend with ad
 ## Hackathon Project
 **iQOO Builders Cup 2026**
 CAMOD is being developed as an exploration of AI-powered mobile photography and intelligent smartphone experiences.
+
+- [x] Project concept and initial design
+- [x] Android project setup
+- [ ] Camera integration
+- [ ] Real-time visual processing
+- [ ] AI Looks implementation
+- [ ] Prompt-based customization
+- [ ] Performance optimization
+- [ ] Final prototype
 
 ## Project Status
 
