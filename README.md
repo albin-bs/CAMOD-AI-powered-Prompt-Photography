@@ -1,2 +1,59 @@
-# CAMOD---AI-powered-Camera-Application
-CAMOD is an AI-powered Android camera that combines traditional photography with intelligent visual processing, real-time GPU-accelerated effects, and customizable AI Looks using natural-language prompts, making creative photography simple and accessible.
+# CAMOD — AI-Powered Camera
+
+**Redefining mobile photography through artificial intelligence.**
+CAMOD is an AI-powered Android camera application designed to bring intelligent visual processing and creative flexibility into a unified photography experience. It combines conventional camera functionality with AI-assisted visual effects, customizable creative styles, and GPU-accelerated processing.
+
+## Vision
+To transform the traditional smartphone camera into an intelligent creative platform where users can capture, customize, and experiment with photography using AI.
+
+## The Problem
+Most smartphone camera applications focus primarily on capturing images, while advanced creative editing and AI-powered transformations often require separate applications.
+This creates a fragmented experience between capturing a photograph and creatively transforming it.
+
+## Proposed Solution
+CAMOD aims to integrate traditional photography and AI-powered creativity into a single Android application.
+Users can access conventional camera controls while exploring intelligent visual effects and personalized styles through an intuitive interface.
+
+## Key Features
+- **AI Looks:** Explore and apply customizable AI-powered visual styles.
+- **Natural Language Prompts:** Describe creative effects using text prompts.
+- **Real-Time Processing:** Explore GPU-accelerated visual effects.
+- **Camera Controls:** Essential photography controls such as focus, zoom, exposure, and flash.
+- **Creative Presets:** Save and reuse personalized visual configurations.
+- **Minimalist Interface:** A clean, intuitive camera experience.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Kotlin | Primary programming language |
+| Jetpack Compose | Modern Android UI |
+| CameraX | Camera integration |
+| OpenGL ES 2.0 | GPU-accelerated graphics processing |
+| AI Models | Intelligent visual processing and creative effects |
+
+## Development Approach
+CAMOD is being developed with a modular architecture, separating camera functionality, user interface, graphics processing, and AI-related components.
+This approach aims to make the application scalable and easier to extend with additional intelligent photography capabilities.
+
+## Future Scope
+- Advanced on-device AI processing.
+- More intelligent photography enhancements.
+- Personalized AI-generated visual styles.
+- Improved real-time image transformations.
+- Deeper integration with smartphone camera hardware.
+
+## Platform
+- Android
+- Smartphone-first experience
+
+## Hackathon Project
+**iQOO Builders Cup 2026**
+CAMOD is being developed as an exploration of AI-powered mobile photography and intelligent smartphone experiences.
+
+## Project Status
+🚧 Under Development
+This repository currently contains the project's documentation. Source code and implementation details will be added as development progresses.
+
+---
+**CAMOD — Capture Beyond the Ordinary.**
