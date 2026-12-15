@@ -2,6 +2,8 @@
 <img src="./camod logo.png" alt="CAMOD LOGO" width="300"/>
 </p>
 
+![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
+
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android" />
   <img src="https://img.shields.io/badge/Language-Kotlin-purple?style=for-the-badge&logo=kotlin" />
@@ -40,6 +42,20 @@ Users can access conventional camera controls while exploring intelligent visual
 | CameraX | Camera integration |
 | OpenGL ES 2.0 | GPU-accelerated graphics processing |
 | AI Models | Intelligent visual processing and creative effects |
+
+<h2 align="center">🛠️ Technologies & Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,git,github&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+  <img src="https://img.shields.io/badge/CameraX-34A853?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenGL%20ES-5586A4?style=for-the-badge&logo=opengl&logoColor=white" />
+  <img src="https://img.shields.io/badge/GLSL-GPU%20Shaders-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Android%20SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+</p>
 
 ## Development Approach
 CAMOD is being developed with a modular architecture, separating camera functionality, user interface, graphics processing, and AI-related components.
