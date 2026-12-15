@@ -55,6 +55,7 @@ CAMOD is being developed as an exploration of AI-powered mobile photography and 
       alt="Under Development"
     />
   </a>
+
 This repository currently contains the project's documentation. Source code and implementation details will be added as development progresses.
 
 ---
