@@ -96,17 +96,13 @@ Future development may explore:
 - **Custom Creative Styles** – Allowing users to experiment with their own visual references and reusable styles.
 - **Adaptive AI Processing** – Optimising features according to device capabilities and available resources.
 
+
 ## People Behind CAMOD
 
-CAMOD is brought to life through collaboration, creativity and a shared interest in technology.
-
 <div align="center">
-
-| **Albin Binu Sebastian** | **Actinker** | **nabzzaki** |
-|:---:|:---:|:---:|
-| Project Developer | Contributor | Contributor |
-| [GitHub Profile](https://github.com/YOUR_GITHUB_USERNAME) | [GitHub Profile](https://github.com/Actinker) | [GitHub Profile](https://github.com/nabzzaki) |
-
+  <img src="https://github.com/albin_bs.png" width="100" alt="Albin"/>
+  <img src="https://github.com/Actinker.png" width="100" alt="Actinker"/>
+  <img src="https://github.com/nabzzaki.png" width="100" alt="nabzzaki"/>
 </div>
 
 ---
