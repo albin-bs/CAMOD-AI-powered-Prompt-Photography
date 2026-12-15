@@ -18,10 +18,6 @@
     <img src="https://img.shields.io/badge/Status-Under%20Development-orange?style=for-the-badge" alt="Under Development"/>
   </p>
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Repository%20Views&color=7E3ACE&style=flat" alt="Profile Views"/>
-  </p>
-
 </div>
 
 ---
@@ -95,36 +91,13 @@ Future development may explore:
 - **Custom Creative Styles** – Allowing users to experiment with their own visual references and reusable styles.
 - **Adaptive AI Processing** – Optimising features according to device capabilities and available resources.
 
-## Development Roadmap
-
-| Phase | Focus |
-|:---:|---|
-| 01 | Android camera foundation |
-| 02 | AI image transformation |
-| 03 | Creative presets and editing controls |
-| 04 | Image comparison and management |
-| 05 | Performance optimisation and device compatibility |
-| 06 | Exploration of advanced AI and AR capabilities |
-
 ## Project Status
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/PROJECT-UNDER%20DEVELOPMENT-orange?style=for-the-badge&logo=github" alt="Project Status"/>
-
-</div>
 
 CAMOD is currently in its early development stage.
 
 The initial focus is on establishing a functional Android camera experience and integrating AI-powered image transformation.
 
 The application will evolve through incremental development, with new capabilities introduced as they become technically feasible.
-
-## Contributing
-
-CAMOD is an evolving project, and improvements, suggestions and ideas are welcome.
-
-If you're interested in AI, Android development, computer vision or creative technology, feel free to explore the project.
 
 ---
 
@@ -134,13 +107,7 @@ If you're interested in AI, Android development, computer vision or creative tec
 
   <h3>Shape Your Reality.</h3>
 
-  <p><i>Understand. Imagine. Interact. Create.</i></p>
-
   <img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&size=22&pause=1000&color=7E3ACE&center=true&vCenter=true&width=435&lines=Thanks+for+visiting!;Keep+creating.;Keep+imagining." alt="Thanks for visiting"/>
-
-  <br/>
-
-  <img src="https://github.com/platane/snk/raw/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" width="100%"/>
 
   <br/>
 
