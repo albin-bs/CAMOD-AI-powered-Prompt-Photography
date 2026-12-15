@@ -1,11 +1,4 @@
-# CAMOD — Shape Your Reality.
-
-\<img src="./camod logo.png" alt="CAMOD LOGO" width="220"/>
-
-
-
-\
-
+<img src="./camod logo.png" alt="CAMOD LOGO" width="220"/>
 
 **A Spatially Intelligent Generative Camera**
 
