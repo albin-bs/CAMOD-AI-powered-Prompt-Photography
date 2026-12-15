@@ -2,7 +2,7 @@
 <img src="./camod logo.png" alt="CAMOD LOGO" width="300"/>
 </p>
 
-![Typing Animation](https://waveify.onrender.com/api/typing/terminal?text=Shape+your+reality&speed=50&color=%23000000&backgroundColor=%23ffffff&fontSize=20&fontFamily=monospace&width=400&height=60&cursor=true&cursorColor=%23000000&type=terminal&prompt=&soundEnabled=true&easing=easeIn)
+![Typing Animation](https://waveify.onrender.com/api/typing/classic?text=Redefining+mobile+photography+through+artificial+intelligence.+CAMOD+is+an+AI-powered+Android+camera+application+designed+to+bring+intelligent+visual+processing+and+creative+flexibility+into+a+unified+photography+experience.+It+combines+conventional+camera+functionality+with+AI-assisted+visual+effects%2C+customizable+creative+styles%2C+and+GPU-accelerated+processing.&speed=50&color=%23000000&backgroundColor=%23ffffff&fontSize=20&fontFamily=monospace&width=400&height=60&cursor=true&cursorColor=%23000000&type=classic&prompt=)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android" />
