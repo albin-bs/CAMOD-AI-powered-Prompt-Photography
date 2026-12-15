@@ -96,8 +96,6 @@ Future development may explore:
 - **Custom Creative Styles** – Allowing users to experiment with their own visual references and reusable styles.
 - **Adaptive AI Processing** – Optimising features according to device capabilities and available resources.
 
----
-
 ## People Behind CAMOD
 
 <div align="center">
@@ -129,8 +127,6 @@ Future development may explore:
     </tr>
   </table>
 </div>
-
----
 
 <div align="center">
 
