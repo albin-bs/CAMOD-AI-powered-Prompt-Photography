@@ -1,5 +1,5 @@
 <img src="public/camod.png" alt="CAMOD" width="800"/>
-## CAMOD
+# CAMOD
 ## An AI-Powered Camera
 
 **Redefining mobile photography through artificial intelligence.**
