@@ -49,6 +49,7 @@ CAMOD is being developed as an exploration of AI-powered mobile photography and 
 
 ## Project Status
 Under Development
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=%237E3ACE&size=30&center=true&vCenter=true&width=450&lines=Under development" alt="Under development"></a>
 This repository currently contains the project's documentation. Source code and implementation details will be added as development progresses.
 
 ---
