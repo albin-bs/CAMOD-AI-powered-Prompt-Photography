@@ -33,7 +33,7 @@ Users can access conventional camera controls while exploring intelligent visual
 
 ## Technologies and Tools
 
-| Badges | Purpose |
+| Software | Purpose |
 |---|---|
 | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) | Primary programming language |
 | ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white) | Android development environment |
@@ -67,9 +67,9 @@ This approach aims to make the application scalable and easier to extend with ad
   <p align="right"></p>
 <div align="center" ><img alt="" width="100%" src="https://github.com/Carol42/Carol42/blob/main/assets/footer.png"></div>
 </div>
-<a href="#top"><img src="https://img.shields.io/static/v1?label&message=back+to+top&color=7E3ACE&style=flat&logo" alt="back to top" /></a
-**CAMOD — Capture Beyond the Ordinary.**
+<a href="#top"><img src="https://img.shields.io/static/v1?label&message=back+to+top&color=7E3ACE&style=flat&logo" alt="back to top" /></a>
 
+**CAMOD — Capture Beyond the Ordinary.**
 ![Wave Animation](https://waveify.onrender.com/api/wave?color=%23007CF0&height=150&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
 
 </div>
