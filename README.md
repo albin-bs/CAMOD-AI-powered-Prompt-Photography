@@ -79,38 +79,6 @@ Future development may explore:
 - **Custom Creative Styles** – Allowing users to experiment with their own visual references and reusable styles.
 - **Adaptive AI Processing** – Optimising features according to device capabilities and available resources.
 
-## People Behind CAMOD
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/albin-bs">
-          <img src="https://github.com/albin-bs.png" width="110" alt="Albin"/>
-        </a>
-        <br/>
-        <b>albin-bs</b>
-      </td>
-      <td width="40"></td>
-      <td align="center">
-        <a href="https://github.com/Actinker">
-          <img src="https://github.com/Actinker.png" width="110" alt="Actinker"/>
-        </a>
-        <br/>
-        <b>Actinker</b>
-      </td>
-      <td width="40"></td>
-      <td align="center">
-        <a href="https://github.com/nabzzaki">
-          <img src="https://github.com/nabzzaki.png" width="110" alt="nabzzaki"/>
-        </a>
-        <br/>
-        <b>nabzzaki</b>
-      </td>
-    </tr>
-  </table>
-</div>
-
 <div align="center">
 
   <img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&size=22&pause=1000&color=7E3ACE&center=true&vCenter=true&width=435&lines=Thanks+for+visiting!;Keep+creating.;Keep+imagining." alt="Thanks for visiting"/>
